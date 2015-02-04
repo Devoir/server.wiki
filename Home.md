@@ -1,0 +1,74 @@
+#Devoir API
+
+***
+
+#Users
+**GET /api/users**   
+Parameters: NONE  
+Returns a list of all users. For use by admin only.   
+
+**POST /api/users**   
+Parameters: username, email   
+Creates a new user   
+
+**GET /api/users/{userID}**   
+Parameters: userID, token   
+Returns the specified user   
+
+**PUT /api/users/{userID}**   
+Parameters: userID, token, username, password, email   
+Updates the specified user   
+
+**GET /auth/google**   
+Parameters: none    
+The request will be redirected to Google for authentication   
+
+**POST /api/logout**   
+Logs out the user   
+
+#Courses
+**GET /api/courses**   
+Parameters: userID   
+Returns a list of the user's calendars
+
+**POST /api/courses**   
+Parameters: userID, name, color, visible    
+Imports the course if there is an icalFeed    
+else, create a course from information provided    
+
+**GET /api/courses/{courseID}**   
+Parameters: userID   
+Returns the specified calendar   
+
+**PUT /api/courses/{courseID}**   
+Parameters: userID, name, color, visible, icalFeed   
+Updates the specified calendar   
+
+**DELETE /api/courses/{courseID}**   
+Parameters: userID   
+Deletes the specified calendar   
+
+#Tasks
+**GET /api/courses/{courseID}/tasks**   
+Parameters: NONE   
+Returns all the tasks for a particular calendar   
+
+**POST /api/courses/{courseID}/tasks**   
+Parameters: userID, name, description, startDate, endDate, completed, visible (optional)  
+Creates a new task belonging to the specified calendar   
+
+**POST /api/courses/{courseID}/tasks/import**   
+Parameters: icalFeed  
+Imports events from icalendar into course
+
+**GET /api/tasks/{taskID}**   
+Parameters: NONE   
+Returns the specified task   
+
+**PUT /api/tasks/{taskID}**   
+Parameters: userID, name, description, startDate, endDate, completed, visible (optional)  
+Updates the specified task   
+
+**DELETE /api/tasks/{taskID}**   
+Parameters: userID   
+Deletes the specified task
