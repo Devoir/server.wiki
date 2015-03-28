@@ -28,8 +28,32 @@ Logs out the user
 
 #Courses
 **GET /api/courses**   
-Parameters: userID   
-Returns a list of the user's calendars
+Request Body:
+
+    {
+        user_id: 5
+    }
+
+Response Body:
+
+    [{
+        id: 7,
+        name: 'CS 428',
+        color: '#FF0000',
+        visible: true,
+        ical_feed_url: 'Some URL',
+        user_id: 5
+    },
+    {
+        id: 8,
+        name: 'CS 450',
+        color: '#FF0000',
+        visible: false,
+        ical_feed_url: 'Some URL',
+        user_id: 5
+    }]
+
+Returns a list of the user's calendars.
 
 **POST /api/courses**   
 Request Body:
@@ -51,8 +75,24 @@ Response Body:
 Imports the course if there is an icalFeedURL. Otherwise, creates a course from the information provided. Returns the ID of the created course.    
 
 **GET /api/courses/{courseID}**   
-Parameters: userID   
-Returns the specified calendar   
+Request Body:
+
+    {
+        user_id: 5
+    }
+
+Response Body:
+
+    {
+        id: 7,
+        name: 'CS 428',
+        color: '#FF0000',
+        visible: true,
+        ical_feed_url: 'Some URL',
+        user_id: 5
+    }
+
+Returns the specified calendar.   
 
 **PUT /api/courses/{courseID}**   
 Request Body:
