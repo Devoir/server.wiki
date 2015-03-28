@@ -44,6 +44,28 @@ Logs in the user.
 Logs out the user   
 
 #Courses
+**GET /api/users/{userID}/courses**   
+Response Body:
+
+    [{
+        id: 7,
+        name: 'CS 428',
+        color: '#FF0000',
+        visible: true,
+        ical_feed_url: 'Some URL',
+        user_id: 5
+    },
+    {
+        id: 8,
+        name: 'CS 450',
+        color: '#FF0000',
+        visible: false,
+        ical_feed_url: 'Some URL',
+        user_id: 5
+    }]
+
+Returns a list of the user's calendars.
+
 **GET /api/courses**   
 Request Body:
 
