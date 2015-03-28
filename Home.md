@@ -31,6 +31,7 @@ Request Body:
     }
 
 Response Body:
+
     {
         id: 1,
         email: 'example@email.com',
