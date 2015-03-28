@@ -32,7 +32,8 @@ Parameters: userID
 Returns a list of the user's calendars
 
 **POST /api/courses**   
-Parameters: userID, name, color, visible, icalFeed   
+Body: {name: 'CS 428', color: '#FF0000', visible: true, ical_feed_url: 'Some URL', user_id: 5}   
+Return Body: {id: 15} (ID of the created course)   
 Imports the course if there is an icalFeed    
 else, create a course from information provided    
 
