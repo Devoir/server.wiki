@@ -75,7 +75,7 @@ Updates the specified calendar.
 Request Body:
 
     {
-        courseId: 5
+        user_id: 5
     }
 
 Response Body:
@@ -90,8 +90,27 @@ Parameters: userID
 Returns all the tasks for a particular calendar   
 
 **POST /api/courses/{courseID}/tasks**   
-Parameters: userID, name, description, startDate, endDate, completed, visible (optional)  
-Creates a new task belonging to the specified calendar   
+Request Body:
+
+    {
+        name: 'homework1',
+        description: 'boring stuff',
+        start_date: '2015/01/01',
+        end_date: '2015/01/01',
+        complete: false,
+        visible: false,
+        user_last_updated: '2015/01/01',
+        ical_last_updated: '2015/01/01',
+        course_id: 10
+    }
+
+Response Body:
+
+    {
+        id: 25
+    }
+
+Creates a new task belonging to the specified calendar.   
 
 **POST /api/courses/{courseID}/tasks/import**   
 Parameters: icalFeed  
@@ -102,9 +121,35 @@ Parameters: userID
 Returns the specified task   
 
 **PUT /api/tasks/{taskID}**   
-Parameters: userID, name, description, startDate, endDate, completed, visible (optional)  
-Updates the specified task   
+Request Body:
+
+    {
+        name: 'homework1',
+        description: 'boring stuff',
+        start_date: '2015/01/01',
+        end_date: '2015/01/01',
+        complete: false,
+        visible: false,
+        user_last_updated: '2015/01/01',
+        ical_last_updated: '2015/01/01',
+        course_id: 10
+    }
+
+Response Body:
+
+    {}
+
+Updates the specified task.
 
 **DELETE /api/tasks/{taskID}**   
-Parameters: userID   
-Deletes the specified task
+Request Body:
+
+    {
+        user_id: 5
+    }
+
+Response Body:
+
+    {}
+
+Deletes the specified task.
