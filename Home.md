@@ -75,7 +75,7 @@ Updates the specified calendar.
 Request Body:
 
     {
-        user_id: 5
+        courseId: 5
     }
 
 Response Body:
