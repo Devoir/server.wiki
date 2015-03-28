@@ -87,7 +87,7 @@ Deletes the specified calendar.
 #Tasks
 **GET /api/courses/{courseID}/tasks**   
 Parameters: userID   
-Returns all the tasks for a particular calendar   
+Returns all the tasks for a particular calendar.   
 
 **POST /api/courses/{courseID}/tasks**   
 Request Body:
@@ -117,8 +117,28 @@ Parameters: icalFeed
 Imports events from icalendar into course
 
 **GET /api/tasks/{taskID}**   
-Parameters: userID   
-Returns the specified task   
+Request Body:
+
+    {
+        user_id: 5
+    }
+
+Response Body:
+
+    {
+        id: 10,
+        name: 'homework1',
+        description: 'boring stuff',
+        start_date: '2015/01/01',
+        end_date: '2015/01/01',
+        complete: false,
+        visible: false,
+        user_last_updated: '2015/01/01',
+        ical_last_updated: '2015/01/01',
+        course_id: 10
+    }
+
+Gets the specified task.   
 
 **PUT /api/tasks/{taskID}**   
 Request Body:
