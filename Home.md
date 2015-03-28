@@ -32,22 +32,56 @@ Parameters: userID
 Returns a list of the user's calendars
 
 **POST /api/courses**   
-Request Body: {name: 'CS 428', color: '#FF0000', visible: true, ical_feed_url: 'Some URL', user_id: 5}   
-Response Body: {id: 15} (ID of the created course)   
-Imports the course if there is an icalFeedURL. Otherwise, creates a course from information provided    
+Request Body:
+
+    {
+        name: 'CS 428',
+        color: '#FF0000',
+        visible: true,
+        ical_feed_url: 'Some URL',
+        user_id: 5
+    }
+
+Response Body:
+
+    {
+        id: 15
+    }
+
+Imports the course if there is an icalFeedURL. Otherwise, creates a course from the information provided. Returns the ID of the created course.    
 
 **GET /api/courses/{courseID}**   
 Parameters: userID   
 Returns the specified calendar   
 
 **PUT /api/courses/{courseID}**   
-Request Body: {name: 'CS 428', color: '#FF0000', visible: true, ical_feed_url: 'Some URL', user_id: 5}   
-Response Body: {}
+Request Body:
+
+    {
+        name: 'CS 428',
+        color: '#FF0000',
+        visible: true,
+        ical_feed_url: 'Some URL',
+        user_id: 5
+    }
+
+Response Body:
+
+    {}
+
 Updates the specified calendar.   
 
 **DELETE /api/courses/{courseID}**   
-Request Body: {user_id: 5}
-Response Body: {} 
+Request Body:
+
+    {
+        user_id: 5
+    }
+
+Response Body:
+
+    {} 
+
 Deletes the specified calendar.   
 
 #Tasks
