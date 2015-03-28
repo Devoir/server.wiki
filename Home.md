@@ -23,6 +23,22 @@ Updates the specified user
 Parameters: none    
 The request will be redirected to Google for authentication   
 
+**POST /api/login**   
+Request Body:
+
+    {
+        email: 'example@email.com'
+    }
+
+Response Body:
+    {
+        id: 1,
+        email: 'example@email.com',
+        display_name: 'John Doe'
+    }
+
+Logs in the user.   
+
 **POST /api/logout**   
 Logs out the user   
 
