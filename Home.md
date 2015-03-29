@@ -170,16 +170,17 @@ Returns all the tasks for a particular calendar.
 
 **POST /api/courses/{courseID}/tasks**   
 Request Body:
+Note on Dates: Use ISO format https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toISOString
 
     {
         name: 'homework1',
         description: 'boring stuff',
-        start_date: '2015/01/01',
-        end_date: '2015/01/01',
+        start_date: '2011-10-05T14:48:00.000Z',
+        end_date: '2011-10-05T14:48:00.000Z',
         complete: false,
         visible: false,
-        user_last_updated: '2015/01/01',
-        ical_last_updated: '2015/01/01',
+        user_last_updated: '2011-10-05T14:48:00.000Z',
+        ical_last_updated: '2011-10-05T14:48:00.000Z',
         course_id: 10
     }
 
@@ -208,12 +209,12 @@ Response Body:
         id: 10,
         name: 'homework1',
         description: 'boring stuff',
-        start_date: '2015/01/01',
-        end_date: '2015/01/01',
+        start_date: '2011-10-05T14:48:00.000Z',
+        end_date: '2011-10-05T14:48:00.000Z',
         complete: false,
         visible: false,
-        user_last_updated: '2015/01/01',
-        ical_last_updated: '2015/01/01',
+        user_last_updated: '2011-10-05T14:48:00.000Z',
+        ical_last_updated: '2011-10-05T14:48:00.000Z',
         course_id: 10
     }
 
@@ -225,12 +226,12 @@ Request Body:
     {
         name: 'homework1',
         description: 'boring stuff',
-        start_date: '2015/01/01',
-        end_date: '2015/01/01',
+        start_date: '2011-10-05T14:48:00.000Z',
+        end_date: '2011-10-05T14:48:00.000Z',
         complete: false,
         visible: false,
-        user_last_updated: '2015/01/01',
-        ical_last_updated: '2015/01/01',
+        user_last_updated: '2011-10-05T14:48:00.000Z',
+        ical_last_updated: '2011-10-05T14:48:00.000Z',
         course_id: 10
     }
 
