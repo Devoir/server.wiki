@@ -193,6 +193,39 @@ Response Body:
 Creates a new task belonging to the specified calendar.   
 
 **POST /api/courses/{courseID}/tasks/import**   
+Request Body:
+
+    {
+        icalFeed: 'some url'
+    }
+
+Response Body:
+
+    [{
+         id: 10,
+         name: 'homework1',
+         description: 'boring stuff',
+         start_date: '2011-10-05T14:48:00.000Z',
+         end_date: '2011-10-05T14:48:00.000Z',
+         complete: false,
+         visible: false,
+         user_last_updated: '2011-10-05T14:48:00.000Z',
+         ical_last_updated: '2011-10-05T14:48:00.000Z',
+         course_id: 10
+      },
+      {
+         id: 11,
+         name: 'homework2',
+         description: 'boring stuff',
+         start_date: '2011-10-05T14:48:00.000Z',
+         end_date: '2011-10-05T14:48:00.000Z',
+         complete: false,
+         visible: false,
+         user_last_updated: '2011-10-05T14:48:00.000Z',
+         ical_last_updated: '2011-10-05T14:48:00.000Z',
+         course_id: 10
+      }]
+
 Parameters: icalFeed  
 Imports events from icalendar into course
 
