@@ -226,8 +226,7 @@ Response Body:
          course_id: 10
       }]
 
-Parameters: icalFeed  
-Imports events from icalendar into course
+Imports events from iCalendar feed into course.
 
 **GET /api/tasks/{taskID}**   
 Request Body:
